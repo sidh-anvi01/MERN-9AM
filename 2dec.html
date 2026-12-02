@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <h1>asynchronous javascript : </h1>
+
+
+
+    <script>
+
+
+// async / await: 
+
+
+
+        // console.log("1")
+        // console.log("2")
+        // async function check() {
+        //     await console.log("3")
+        //     console.log("4")
+        //     console.log("5")
+        // }
+        // check()
+        // console.log("6")
+        // console.log("7")
+        // console.log("8")
+
+
+
+        // * timing functions : 
+
+
+// setTimeout(): 
+
+
+
+// setTimeout(()=>{
+//     console.log("this is settime out ")
+// },2000)
+
+
+
+
+// setInterval(() => {
+//     console.log("this is interval ")
+// }, 3000);
+
+
+timer=  setInterval(() => {
+    a=1 
+    console.log(a)
+   
+
+}, 1000);
+
+
+
+
+setInterval(() => {
+    clearTimeout(timer)
+}, 10000);
+    </script>
+
+
+</body>
+
+</html>
